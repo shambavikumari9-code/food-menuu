@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A simple, responsive food menu website.">
+  <title>FreshBite | Food Menu</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="FreshBite home">Fresh<span>Bite</span></a>
+    <p>Good food. Good mood.</p>
+  </header>
+
+  <main class="container">
+    <section class="intro">
+      <p class="eyebrow">MADE FRESH DAILY</p>
+      <h1>Our Food Menu</h1>
+      <p>Find something delicious for every craving.</p>
+    </section>
+
+    <section class="menu-tools" aria-label="Menu filters">
+      <label class="search-label" for="searchInput">Search menu</label>
+      <input id="searchInput" type="search" placeholder="Search food..." autocomplete="off">
+      <div class="filters" id="filters">
+        <button class="filter-btn active" type="button" data-category="All">All</button>
+        <button class="filter-btn" type="button" data-category="Breakfast">Breakfast</button>
+        <button class="filter-btn" type="button" data-category="Lunch">Lunch</button>
+        <button class="filter-btn" type="button" data-category="Dinner">Dinner</button>
+        <button class="filter-btn" type="button" data-category="Drinks">Drinks</button>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-heading">
+        <h2>Popular dishes</h2>
+        <span id="resultCount" aria-live="polite"></span>
+      </div>
+      <div class="menu-grid" id="menuGrid"></div>
+      <p class="empty-state" id="emptyState" hidden>No dishes found. Try another search.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> FreshBite. Made with care.</p>
+  </footer>
+</body>
+</html>
